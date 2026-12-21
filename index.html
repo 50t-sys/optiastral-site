@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OptiAstral — arrête de baisser tes graphismes</title>
+  <meta name="description" content="OptiAstral nettoie Windows et règle ta machine pour le jeu. Un exe de 71,5 Mo pour Valorant, Fortnite, Roblox et le reste. Windows 10/11, 64 bits.">
+  <meta name="theme-color" content="#12110e">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="OptiAstral — arrête de baisser tes graphismes">
+  <meta property="og:description" content="Un exe de 71,5 Mo qui nettoie Windows, coupe les processus inutiles et applique des réglages de compétition. Profils Valorant, Fortnite, Roblox.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript>
+    <style>
+      .profile-panel[hidden] { display: block; }
+      .faq-a[hidden] { display: block; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5"/><path d="M5 20h14"/></symbol>
+      <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.52.07.07 0 0 0-.08.04c-.21.38-.44.87-.6 1.25a18.3 18.3 0 0 0-5.49 0 12.4 12.4 0 0 0-.62-1.25.08.08 0 0 0-.08-.04 19.7 19.7 0 0 0-4.88 1.52.07.07 0 0 0-.03.03C.53 9.05-.32 13.58.1 18.06a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .08-.03c.46-.63.87-1.3 1.23-1.99a.08.08 0 0 0-.04-.11 13.1 13.1 0 0 1-1.87-.89.08.08 0 0 1-.01-.13l.37-.29a.07.07 0 0 1 .08-.01c3.93 1.79 8.18 1.79 12.06 0a.07.07 0 0 1 .08.01c.12.1.25.2.37.29a.08.08 0 0 1 0 .13c-.6.35-1.22.65-1.88.89a.08.08 0 0 0-.04.11c.36.69.77 1.36 1.22 1.99a.08.08 0 0 0 .09.03 19.8 19.8 0 0 0 6-3.03.08.08 0 0 0 .03-.06c.5-5.17-.84-9.67-3.55-13.66a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.16-1.09-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.16-1.09-2.16-2.42s.96-2.42 2.16-2.42c1.21 0 2.18 1.1 2.16 2.42 0 1.33-.95 2.42-2.16 2.42Z"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="site-head" id="siteHead">
+    <div class="wrap head-row">
+      <a class="brand" href="#top" aria-label="OptiAstral, retour en haut">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><g stroke="currentColor" stroke-width="9" stroke-linecap="round"><path d="M32 9v46M12 20.5l40 23M52 20.5l-40 23"/></g></svg>
+        <span class="brand-name">OptiAstral</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#fonctions">Fonctions</a>
+        <a href="#profils">Profils</a>
+        <a href="#telecharger">L'exe</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="head-side">
+        <a class="disc-link" href="https://discord.gg/8zfxRQ4T8" target="_blank" rel="noopener">Discord</a>
+        <a class="btn btn-orange btn-sm" href="https://github.com/50t-sys/optiastral-site/releases/latest/download/OptiAstral.exe" download="OptiAstral.exe">Télécharger</a>
+        <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile">
+      <a href="#fonctions">Fonctions</a>
+      <a href="#profils">Profils</a>
+      <a href="#telecharger">Télécharger l'exe</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://discord.gg/8zfxRQ4T8" target="_blank" rel="noopener">Discord</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>
+            <span class="h1-row">Arrête de</span>
+            <span class="h1-row">baisser tes</span>
+            <span class="h1-row"><mark>graphismes.</mark></span>
+          </h1>
+          <p class="hero-lead">
+            OptiAstral nettoie Windows, coupe les processus qui pompent ton proc' et applique des réglages de compétition.
+            Tu choisis ton jeu, tu cliques, tu joues.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-orange btn-xl" href="https://github.com/50t-sys/optiastral-site/releases/latest/download/OptiAstral.exe" download="OptiAstral.exe">
+              <svg aria-hidden="true"><use href="#i-down"/></svg>Télécharger OptiAstral.exe
+            </a>
+            <a class="btn btn-line btn-xl" href="https://discord.gg/8zfxRQ4T8" target="_blank" rel="noopener">Ouvrir le Discord</a>
+          </div>
+          <dl class="spec-strip">
+            <div><dt>Version</dt><dd>1.2.47.859</dd></div>
+            <div><dt>Taille</dt><dd>71,5 Mo</dd></div>
+            <div><dt>Système</dt><dd>Windows 10/11, 64 bits</dd></div>
+            <div><dt>Retour arrière</dt><dd>Sauvegarde incluse</dd></div>
+          </dl>
+        </div>
+
+        <figure class="dyno">
+          <span class="tape tape-a" aria-hidden="true"></span>
+          <span class="tape tape-b" aria-hidden="true"></span>
+          <div class="dyno-head">
+            <span>Fiche de passage · exemple</span>
+            <span>OptiAstral / 01</span>
+          </div>
+          <div class="dyno-body">
+            <div class="dyno-big">
+              <span class="dyno-num">84<span class="dyno-arrow" aria-hidden="true">→</span>152</span>
+              <span class="dyno-cap">images par seconde, avant et après le boost. Un exemple, pas une promesse.</span>
+            </div>
+            <span class="stamp" aria-hidden="true">À vérifier<br>chez toi</span>
+          </div>
+          <div class="dyno-legend" aria-hidden="true">
+            <span><i class="swatch swatch-before"></i>Avant : 84 FPS</span>
+            <span><i class="swatch swatch-after"></i>Après : 152 FPS</span>
+          </div>
+          <svg class="dyno-chart" viewBox="0 0 520 150" preserveAspectRatio="none" aria-hidden="true">
+            <path class="chart-fill" d="M4 112 L30 96 L56 88 L82 80 L108 74 L134 66 L160 62 L186 54 L212 58 L238 50 L264 46 L290 40 L316 44 L342 36 L368 34 L394 30 L420 32 L446 24 L472 22 L496 18 L516 20 L516 150 L4 150 Z"/>
+            <path class="chart-before" d="M4 118 L30 112 L56 122 L82 104 L108 116 L134 108 L160 120 L186 98 L212 112 L238 100 L264 118 L290 104 L316 116 L342 108 L368 122 L394 110 L420 118 L446 106 L472 116 L496 108 L516 114"/>
+            <path class="chart-after" d="M4 112 L30 96 L56 88 L82 80 L108 74 L134 66 L160 62 L186 54 L212 58 L238 50 L264 46 L290 40 L316 44 L342 36 L368 34 L394 30 L420 32 L446 24 L472 22 L496 18 L516 20"/>
+            <circle class="chart-dot-before" cx="4" cy="118" r="4"/>
+            <circle class="chart-dot-after" cx="516" cy="20" r="5"/>
+          </svg>
+          <figcaption class="dyno-foot">
+            <span>Test fictif : portable 16 Go, RTX 3060, preset compétitif.</span>
+            <span>Chiffres d'illustration</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BANDEAU JEUX -->
+    <section class="games" aria-label="Jeux pris en charge">
+      <div class="wrap games-row">
+        <span class="games-intro">On règle la machine pour</span>
+        <ul class="games-list">
+          <li>Valorant</li>
+          <li>Fortnite</li>
+          <li>Roblox</li>
+          <li>CS2</li>
+          <li>Rocket League</li>
+          <li>Warzone</li>
+          <li>GTA V</li>
+          <li>Minecraft</li>
+          <li>et le reste de ta bibliothèque</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FONCTIONS -->
+    <section class="section paper" id="fonctions">
+      <div class="wrap">
+        <div class="sec-top">
+          <span class="sec-index" aria-hidden="true">01</span>
+          <h2 class="sec-title">Ce que ça fait à ta machine</h2>
+          <p class="sec-note">Six passes, dans cet ordre ou presque. Chaque changement est écrit noir sur blanc avant que tu valides.</p>
+        </div>
+        <ol class="ledger">
+          <li class="ledger-row">
+            <span class="ledger-no">01</span>
+            <div class="ledger-main">
+              <h3>Nettoyage disque</h3>
+              <p>Temporaires, caches de navigateurs, journaux et restes d'installations. Le genre de trucs que Windows accumule sans jamais demander ton avis.</p>
+            </div>
+            <span class="ledger-tag">~1,8 Go</span>
+          </li>
+          <li class="ledger-row">
+            <span class="ledger-no">02</span>
+            <div class="ledger-main">
+              <h3>Priorité processeur</h3>
+              <p>Le jeu passe devant. Les programmes en arrière-plan attendent leur tour le temps de la session, et reprennent après.</p>
+            </div>
+            <span class="ledger-tag">pendant la partie</span>
+          </li>
+          <li class="ledger-row">
+            <span class="ledger-no">03</span>
+            <div class="ledger-main">
+              <h3>Démarrage allégé</h3>
+              <p>Les programmes qui se lancent tout seuls avec Windows sont listés, tuiles, coupés. Ton bureau s'ouvre plus vite.</p>
+            </div>
+            <span class="ledger-tag">au démarrage</span>
+          </li>
+          <li class="ledger-row">
+            <span class="ledger-no">04</span>
+            <div class="ledger-main">
+              <h3>Réglages réseau</h3>
+              <p>Cache DNS vidé, paramètres TCP et plan de paquets ajustés pour limiter les pics de latence en ligne.</p>
+            </div>
+            <span class="ledger-tag">DNS + TCP</span>
+          </li>
+          <li class="ledger-row">
+            <span class="ledger-no">05</span>
+            <div class="ledger-main">
+              <h3>Mode jeu</h3>
+              <p>Les processus gourmands sont mis en pause pendant que tu joues. Rien n'est supprimé, tout reprend à la fin de la session.</p>
+            </div>
+            <span class="ledger-tag">en session</span>
+          </li>
+          <li class="ledger-row is-key">
+            <span class="ledger-no">06</span>
+            <div class="ledger-main">
+              <h3>Sauvegarde et retour arrière</h3>
+              <p>Chaque valeur modifiée est notée avant d'être touchée. Si un réglage te gêne, un clic remet la machine exactement comme avant le boost.</p>
+            </div>
+            <span class="ledger-tag">1 clic</span>
+          </li>
+        </ol>
+        <p class="ledger-foot"><span class="lf-arrow" aria-hidden="true">↳</span>Aucun dossier de jeu n'est ouvert. OptiAstral travaille sur Windows et sur la session en cours, rien d'autre.</p>
+      </div>
+    </section>
+
+    <!-- PROFILS -->
+    <section class="section dark" id="profils">
+      <div class="wrap">
+        <div class="sec-top">
+          <span class="sec-index" aria-hidden="true">02</span>
+          <h2 class="sec-title">Trois profils, un seul clic</h2>
+          <p class="sec-note">Choisis le jeu, OptiAstral applique les réglages qui vont avec. Tu peux changer de profil entre deux parties sans rien réinstaller.</p>
+        </div>
+
+        <div class="profiles">
+          <div class="profile-tabs" role="tablist" aria-label="Choisir un profil de jeu">
+            <button class="profile-tab" id="tab-valorant" role="tab" aria-selected="true" aria-controls="panel-valorant" data-profile="valorant" type="button"><span class="tab-letter">A</span>Valorant</button>
+            <button class="profile-tab" id="tab-fortnite" role="tab" aria-selected="false" aria-controls="panel-fortnite" data-profile="fortnite" tabindex="-1" type="button"><span class="tab-letter">B</span>Fortnite</button>
+            <button class="profile-tab" id="tab-roblox" role="tab" aria-selected="false" aria-controls="panel-roblox" data-profile="roblox" tabindex="-1" type="button"><span class="tab-letter">C</span>Roblox</button>
+          </div>
+
+          <div class="profile-panel active" id="panel-valorant" role="tabpanel" aria-labelledby="tab-valorant">
+            <div class="panel-copy">
+              <h3>Valorant <span class="panel-sub">profil compétitif</span></h3>
+              <p class="panel-desc">Priorité à la réactivité. Le jeu passe devant tout le reste, les frames restent stables dans les duels.</p>
+              <ul class="tweak-list">
+                <li><span class="tw-no">01</span><p>Priorité haute pour le processus du jeu. <span class="tw-sub">Aucun fichier de Riot n'est touché.</span></p></li>
+                <li><span class="tw-no">02</span><p>Plan d'alimentation haute performance activé le temps de la session.</p></li>
+                <li><span class="tw-no">03</span><p>Cache temporaire et journaux nettoyés avant de lancer la partie.</p></li>
+              </ul>
+            </div>
+            <div class="panel-sheet">
+              <div class="sheet-head"><span>Aperçu du profil</span><span>VAL / 01</span></div>
+              <div class="sheet-bars">
+                <div class="meter-row"><div class="meter-head"><span>Fluidité</span><b>92 %</b></div><div class="meter"><i style="--w:92%"></i></div></div>
+                <div class="meter-row"><div class="meter-head"><span>Stabilité réseau</span><b>85 %</b></div><div class="meter"><i style="--w:85%"></i></div></div>
+                <div class="meter-row"><div class="meter-head"><span>Réactivité</span><b>95 %</b></div><div class="meter"><i style="--w:95%"></i></div></div>
+              </div>
+              <p class="sheet-note">Pourcentages d'illustration. Le gain réel dépend de la machine et de son état de départ.</p>
+            </div>
+          </div>
+
+          <div class="profile-panel" id="panel-fortnite" role="tabpanel" aria-labelledby="tab-fortnite" hidden>
+            <div class="panel-copy">
+              <h3>Fortnite <span class="panel-sub">profil équilibré</span></h3>
+              <p class="panel-desc">Des frames régulières dans les constructions comme dans les derniers cercles.</p>
+              <ul class="tweak-list">
+                <li><span class="tw-no">01</span><p>Démarrage allégé pour libérer de la mémoire avant le lancement. <span class="tw-sub">Aucun fichier d'Epic n'est touché.</span></p></li>
+                <li><span class="tw-no">02</span><p>Priorité processeur et carte graphique ajustée pour le jeu.</p></li>
+                <li><span class="tw-no">03</span><p>Fichiers temporaires et journaux accumulés nettoyés.</p></li>
+              </ul>
+            </div>
+            <div class="panel-sheet">
+              <div class="sheet-head"><span>Aperçu du profil</span><span>FRT / 02</span></div>
+              <div class="sheet-bars">
+                <div class="meter-row"><div class="meter-head"><span>Fluidité</span><b>88 %</b></div><div class="meter"><i style="--w:88%"></i></div></div>
+                <div class="meter-row"><div class="meter-head"><span>Stabilité</span><b>90 %</b></div><div class="meter"><i style="--w:90%"></i></div></div>
+                <div class="meter-row"><div class="meter-head"><span>Réactivité</span><b>86 %</b></div><div class="meter"><i style="--w:86%"></i></div></div>
+              </div>
+              <p class="sheet-note">Pourcentages d'illustration. Le gain réel dépend de la machine et de son état de départ.</p>
+            </div>
+          </div>
+
+          <div class="profile-panel" id="panel-roblox" role="tabpanel" aria-labelledby="tab-roblox" hidden>
+            <div class="panel-copy">
+              <h3>Roblox <span class="panel-sub">profil stabilité</span></h3>
+              <p class="panel-desc">Roblox est souvent limité par le processeur. On libère de la puissance pour les expériences les plus chargées.</p>
+              <ul class="tweak-list">
+                <li><span class="tw-no">01</span><p>Mode jeu : les processus inutiles sont mis en pause pendant la session.</p></li>
+                <li><span class="tw-no">02</span><p>Réglages réseau rafraîchis pour limiter les pics de latence. <span class="tw-sub">Aucun fichier de Roblox n'est touché.</span></p></li>
+                <li><span class="tw-no">03</span><p>Cache DNS nettoyé avant de rejoindre une expérience.</p></li>
+              </ul>
+            </div>
+            <div class="panel-sheet">
+              <div class="sheet-head"><span>Aperçu du profil</span><span>RBX / 03</span></div>
+              <div class="sheet-bars">
+                <div class="meter-row"><div class="meter-head"><span>Fluidité</span><b>84 %</b></div><div class="meter"><i style="--w:84%"></i></div></div>
+                <div class="meter-row"><div class="meter-head"><span>Stabilité</span><b>91 %</b></div><div class="meter"><i style="--w:91%"></i></div></div>
+                <div class="meter-row"><div class="meter-head"><span>Réactivité</span><b>82 %</b></div><div class="meter"><i style="--w:82%"></i></div></div>
+              </div>
+              <p class="sheet-note">Pourcentages d'illustration. Le gain réel dépend de la machine et de son état de départ.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEROULE -->
+    <section class="section paper" id="comment">
+      <div class="wrap">
+        <div class="sec-top">
+          <span class="sec-index" aria-hidden="true">03</span>
+          <h2 class="sec-title">Quatre étapes, cinq minutes</h2>
+          <p class="sec-note">Pas de compte à créer, pas de tutoriel de quarante pages. Tu télécharges, tu cliques, tu joues.</p>
+        </div>
+        <ol class="runbook">
+          <li class="run-step">
+            <span class="run-no">01</span>
+            <h3>Télécharge l'exe</h3>
+            <p>Un fichier de 71,5 Mo. Pas d'installateur, pas de barre d'outils surprise.</p>
+          </li>
+          <li class="run-step">
+            <span class="run-no">02</span>
+            <h3>Choisis ton profil</h3>
+            <p>Valorant, Fortnite, Roblox ou le mode général. Tu peux changer d'avis à la prochaine partie.</p>
+          </li>
+          <li class="run-step">
+            <span class="run-no">03</span>
+            <h3>Clique sur boost</h3>
+            <p>OptiAstral lit l'état de ta machine, note ce qu'il s'apprête à changer et applique les réglages. Moins d'une minute.</p>
+          </li>
+          <li class="run-step">
+            <span class="run-no">04</span>
+            <h3>Retourne dans le jeu</h3>
+            <p>Lance ta partie. Si un réglage te gêne, la restauration remet tout comme avant.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- TELECHARGEMENT -->
+    <section class="grab" id="telecharger">
+      <div class="wrap grab-grid">
+        <div class="grab-copy">
+          <h2>Ton exe est là.<br>71,5 Mo, pas un octet de plus.</h2>
+          <p class="grab-lead">OptiAstral.exe est un exécutable Windows 64 bits. Télécharge-le, jette un œil à l'empreinte si tu es du genre prudent, et lance-le.</p>
+          <div class="grab-cta">
+            <a class="btn btn-ink btn-xl" href="https://github.com/50t-sys/optiastral-site/releases/latest/download/OptiAstral.exe" download="OptiAstral.exe">
+              <svg aria-hidden="true"><use href="#i-down"/></svg>Télécharger OptiAstral.exe
+            </a>
+            <a class="grab-link" href="https://discord.gg/8zfxRQ4T8" target="_blank" rel="noopener">Un souci ? Le Discord</a>
+          </div>
+          <p class="grab-hint">Si SmartScreen fait la grimace, compare l'empreinte SHA-256 du fichier téléchargé avec celle de la fiche ci-contre.</p>
+        </div>
+        <div class="manifest" data-impeccable-ignore="hard-offset-shadow">
+          <div class="manifest-head"><span>Fiche technique</span><span>Exe / Windows</span></div>
+          <dl class="manifest-rows">
+            <div><dt>Fichier</dt><dd>OptiAstral.exe</dd></div>
+            <div><dt>Version</dt><dd>1.2.47.859</dd></div>
+            <div><dt>Taille</dt><dd>71,5 Mo (75 020 271 octets)</dd></div>
+            <div><dt>Système</dt><dd>Windows 10 / 11, 64 bits</dd></div>
+            <div><dt>Dépendances</dt><dd>Aucune</dd></div>
+          </dl>
+          <div class="hash">
+            <span>SHA-256 du fichier</span>
+            <code>85d5dc71b0a9a6592dffe4eb81c44ce85aa62fe29c7eeb7b3c4d357364524d08</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCORD -->
+    <section class="slack" id="communaute">
+      <div class="wrap slack-row">
+        <div class="slack-copy">
+          <h2>Le Discord, c'est le quartier général.</h2>
+          <p>Les mises à jour tombent là en premier, et quelqu'un répond quand un réglage coince. Passe jeter un œil, même si c'est juste pour lire.</p>
+        </div>
+        <div class="slack-action">
+          <span class="invite-code">discord.gg/8zfxRQ4T8</span>
+          <a class="btn btn-blurple" href="https://discord.gg/8zfxRQ4T8" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-discord"/></svg>Rejoindre le Discord</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section paper" id="faq">
+      <div class="wrap faq-grid">
+        <div class="faq-intro">
+          <div class="faq-intro-head">
+            <span class="sec-index" aria-hidden="true">04</span>
+            <h2 class="sec-title">Les questions qui reviennent</h2>
+          </div>
+          <p class="sec-note">Tu ne trouves pas la tienne ? Le Discord est ouvert, il y a toujours quelqu'un pour répondre.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <h3><button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-a1">Ça marche sur quels jeux ?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a1" role="region"><div><p>Sur tous ceux qui tournent sous Windows. Les profils sont taillés pour Valorant, Fortnite et Roblox ; le mode général s'occupe du reste de la bibliothèque.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2">Vous touchez à mes fichiers de jeu ?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a2" role="region" hidden><div><p>Non. OptiAstral agit sur Windows et sur la session en cours. Les dossiers de Riot, d'Epic ou de Roblox ne sont jamais ouverts.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3">Je peux annuler un boost ?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a3" role="region" hidden><div><p>Oui. Chaque valeur est notée avant d'être modifiée, et la restauration remet la machine dans son état d'avant le boost.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4">Il faut quoi comme machine ?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a4" role="region" hidden><div><p>Windows 10 ou Windows 11 en 64 bits. Le fichier pèse 71,5 Mo et il n'y a rien d'autre à installer.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5">Mon antivirus ou SmartScreen s'excite, c'est grave ?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a5" role="region" hidden><div><p>Un exécutable récent peut déclencher une alerte de réputation sans que ce soit forcément méchant. Compare l'empreinte SHA-256 du fichier téléchargé avec celle de la fiche technique. S'il reste un doute, demande sur le Discord avant de lancer le fichier.</p></div></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6">Pourquoi les gains changent d'un PC à l'autre ?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-a" id="faq-a6" role="region" hidden><div><p>Une machine chargée gagne plus qu'une machine déjà propre : le nettoyage et la priorité processeur font le gros du travail. Les chiffres de la fiche de passage sont un exemple, pas une garantie.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand">
+          <a class="brand" href="#top" aria-label="OptiAstral, retour en haut">
+            <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><g stroke="currentColor" stroke-width="9" stroke-linecap="round"><path d="M32 9v46M12 20.5l40 23M52 20.5l-40 23"/></g></svg>
+            <span class="brand-name">OptiAstral</span>
+          </a>
+          <p>Un exe pour arrêter de baisser tes graphismes. Fait à la main, pas en série.</p>
+        </div>
+        <div class="foot-col">
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="#fonctions">Fonctions</a></li>
+            <li><a href="#profils">Profils de jeu</a></li>
+            <li><a href="#comment">Comment ça marche</a></li>
+            <li><a href="#telecharger">Télécharger l'exe</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h3>Liens</h3>
+          <ul>
+            <li><a href="https://discord.gg/8zfxRQ4T8" target="_blank" rel="noopener">Discord OptiAstral</a></li>
+            <li><a href="https://github.com/50t-sys/optiastral-site/releases/latest/download/OptiAstral.exe" download="OptiAstral.exe">OptiAstral.exe · 71,5 Mo</a></li>
+            <li><a href="#communaute">Support et entraide</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="year">2026</span> OptiAstral</span>
+        <p>OptiAstral n'est affilié ni à Riot Games, ni à Epic Games, ni à Roblox Corporation, ni à Valve. Les noms de jeux cités appartiennent à leurs propriétaires et servent seulement à dire avec quoi l'outil fonctionne.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
